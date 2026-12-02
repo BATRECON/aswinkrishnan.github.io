@@ -1,297 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#050505">
-  <meta name="description" content="BATRECON, Aswin Krishnan. Cybersecurity, software, IoT and experimental builds.">
-  <title>BATRECON | Aswin Krishnan</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11120f">
+<meta name="description" content="Aswin Krishnan / BATRECON. Cybersecurity portfolio, security operations, labs and projects.">
+<title>BATRECON — Aswin Krishnan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <div class="noise"></div>
-  <div class="cursor cursor-dot"></div>
-  <div class="cursor cursor-ring"></div>
-  <div class="scroll-progress"></div>
+<div class="cursor-dot"></div>
+<header class="header">
+  <a class="wordmark" href="#top">B<span>/</span>TR.</a>
+  <nav class="nav"><a href="#work">WORKS</a><a href="#about">ABOUT</a><a href="#capabilities">SKILLS</a><a href="#credentials">CREDENTIALS</a></nav>
+  <a class="header-contact" href="#contact">LET'S CONNECT <span>↗</span></a>
+  <button class="menu" aria-label="Open menu">☰</button>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="hero-image"></div><div class="hero-shade"></div>
+  <div class="hero-top"><span>BUILDING. TESTING. DEFENDING.</span><span>KERALA, INDIA · 2027</span></div>
+  <div class="hero-content">
+    <p class="overline">ASWIN KRISHNAN <span>—</span> BATRECON</p>
+    <h1>Explore.<br><i>Test.</i><br>Secure.</h1>
+    <div class="hero-bottom"><p>Hands-on security. Real-world curiosity. Always learning.</p><a href="#work" class="round-link">EXPLORE<br>THE WORK <b>↓</b></a></div>
+  </div>
+  <div class="hero-index"><span>SCROLL TO EXPLORE</span><b>01 — 05</b></div>
+</section>
 
-  <nav class="nav" id="nav">
-    <a href="#home" class="brand magnetic" aria-label="BATRECON home">
-      <span class="brand-mark">A</span>
-      <span class="brand-text">BAT<span></span>RECON</span>
-    </a>
+<section class="manifesto" id="about">
+  <div class="section-meta"><span>01 / THE PERSON</span><span>PROFILE</span></div>
+  <div class="manifesto-grid">
+    <h2>Security is not<br>just a toolset.<br>It is a <i>way of<br>thinking.</i></h2>
+    <div class="manifesto-copy"><p class="large">I’m Aswin, a Computer Science and Engineering graduate building a career in cybersecurity, with a strong focus on Security Operations.</p><p>I’m interested in the details others overlook: a strange event in a log, an unexpected network connection, a weakness in an application. I learn by building, testing, investigating and documenting.</p><p>My goal is simple: become the kind of security professional who can turn technical signals into clear decisions.</p><div class="bio-stats"><div><b>B.TECH</b><span>COMPUTER SCIENCE</span></div><div><b>SOC</b><span>CAREER FOCUS</span></div><div><b>INDIA</b><span>BASED IN KERALA</span></div></div></div>
+  </div>
+</section>
 
-    <button class="menu-toggle magnetic" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span>
-    </button>
+<section class="work-section" id="work">
+  <div class="section-meta"><span>02 / SELECTED WORK</span><span>PROJECTS & PRACTICE</span></div>
+  <div class="section-heading"><h2>Ideas made<br><i>tangible.</i></h2><p>A selection of projects and practical environments that reflect how I learn, build and approach technical problems.</p></div>
+  <article class="project project-featured">
+    <div class="project-art safewave-art"><img src="assets/about.png" alt="Abstract project artwork"><div class="art-label">01 / IOT · MACHINE LEARNING</div><div class="art-stamp">SW<br>↗</div><div class="art-caption">ENVIRONMENTAL RISK MONITORING SYSTEM</div></div>
+    <div class="project-description"><div class="project-kicker">FINAL YEAR PROJECT <span>2026</span></div><h3>SAFEWAVE</h3><p>An IoT-based water-quality monitoring and risk-prediction system focused on Naegleria fowleri risk awareness. It collects environmental parameters and uses a Random Forest model to estimate risk. It does not directly detect the amoeba.</p><div class="project-tags">ESP32 / PYTHON / FASTAPI / RANDOM FOREST / FIREBASE</div></div>
+  </article>
+  <div class="project-pair">
+    <article class="project">
+      <div class="project-art soc-art"><div class="terminal-window"><div class="terminal-bar"><i></i><i></i><i></i><span>security-monitor / telemetry</span></div><div class="terminal-content"><small>ENDPOINT VISIBILITY</small><b>EVENT STREAM <em>LIVE</em></b><div class="terminal-line"><span>Windows endpoint</span><i>MONITORED</i></div><div class="terminal-line"><span>File integrity</span><i>ENABLED</i></div><div class="terminal-line"><span>Linux telemetry</span><i>COLLECTING</i></div><div class="graph"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div><div class="art-label">02 / DEFENSIVE SECURITY</div></div>
+      <div class="project-description"><div class="project-kicker">HANDS-ON ENVIRONMENT <span>IN PROGRESS</span></div><h3>SOC HOME LAB</h3><p>A Windows and Linux monitoring environment for practising endpoint visibility, Sysmon telemetry, file integrity monitoring and SIEM-based investigation workflows.</p><div class="project-tags">WAZUH / SYSMON / WINDOWS / LINUX</div></div>
+    </article>
+    <div class="work-note"><span>FIELD NOTES / 001</span><p>Build the lab.<br>Generate the signal.<br><i>Understand the story.</i></p><div class="note-line"></div><small>More documented investigations will appear here as the lab develops.</small></div>
+  </div>
+</section>
 
-    <div class="nav-links">
-      <a href="#about">01 / ABOUT</a>
-      <a href="#work">02 / WORK</a>
-      <a href="#skills">03 / STACK</a>
-      <a href="#contact">04 / CONTACT</a>
-    </div>
-  </nav>
+<section class="capabilities" id="capabilities">
+  <div class="section-meta"><span>03 / CAPABILITIES</span><span>TOOLS & KNOWLEDGE</span></div>
+  <div class="section-heading"><h2>Learn the system.<br><i>Know the signal.</i></h2><p>Tools are part of the process. Understanding what they reveal matters more.</p></div>
+  <div class="capability-list">
+    <article><span>01</span><div><h3>Security Operations</h3><p>Wazuh · SIEM concepts · Log analysis · Alert triage · File integrity monitoring · Incident fundamentals</p></div><b>↗</b></article>
+    <article><span>02</span><div><h3>Offensive Security</h3><p>Nmap · Burp Suite · Metasploit · OWASP Top 10 · Web application testing</p></div><b>↗</b></article>
+    <article><span>03</span><div><h3>Network Analysis</h3><p>Wireshark · TCP/IP · DNS · HTTP/HTTPS · Network reconnaissance</p></div><b>↗</b></article>
+    <article><span>04</span><div><h3>Systems & Identity</h3><p>Kali Linux · Linux · Windows · Active Directory fundamentals · VirtualBox</p></div><b>↗</b></article>
+    <article><span>05</span><div><h3>Development & Automation</h3><p>Python · Bash · FastAPI · HTML · CSS · JavaScript · Firebase</p></div><b>↗</b></article>
+  </div>
+</section>
 
-  <main>
-    <section id="home" class="hero">
-      <canvas id="particles"></canvas>
-      <div class="hero-grid"></div>
-      <div class="hero-glow hero-glow-a"></div>
-      <div class="hero-glow hero-glow-b"></div>
+<section class="credentials" id="credentials">
+  <div class="section-meta"><span>04 / CREDENTIALS</span><span>CONTINUOUS LEARNING</span></div>
+  <div class="section-heading"><h2>Earned, not<br><i>assumed.</i></h2><p>Training milestones and practical learning experiences. Open the original documents to inspect each certificate.</p></div>
+  <div class="credential-grid">
+    <a class="credential" href="assets/offenso-ocsp-certificate.pdf" target="_blank" rel="noopener"><div class="credential-image"><img src="assets/offenso-certificate-preview.png" alt="Offenso Certified Security Professional certificate"><span>VIEW CERTIFICATE ↗</span></div><div class="credential-meta"><span>PROFESSIONAL CERTIFICATION</span><span>28 NOV 2026</span></div><h3>Offenso Certified<br>Security Professional</h3><p>Network, Web Application, Wireless, Android, Active Directory Penetration Testing, Microsoft, SIEM, SOC and Reporting.</p><b>OPEN ORIGINAL PDF ↗</b></a>
+    <a class="credential" href="assets/deloitte-cyber-job-simulation.pdf" target="_blank" rel="noopener"><div class="credential-image"><img src="assets/deloitte-certificate-preview.png" alt="Deloitte Cyber Job Simulation certificate"><span>VIEW CERTIFICATE ↗</span></div><div class="credential-meta"><span>JOB SIMULATION</span><span>16 NOV 2026</span></div><h3>Deloitte Cyber<br>Job Simulation</h3><p>Completed practical tasks in cybersecurity through the Deloitte job simulation experience on Forage.</p><b>OPEN ORIGINAL PDF ↗</b></a>
+  </div>
+</section>
 
-
-      <div class="hero-content">
-        <p class="eyebrow reveal">SYSTEM ONLINE / PORTFOLIO 2026</p>
-        <h1 class="hero-title reveal">
-          <span class="thin">I BUILD</span>
-          <span class="outline">THINGS</span>
-          <span class="accent">THAT MATTER.</span>
-        </h1>
-
-        <div class="hero-sub reveal">
-          <span class="typing-prefix">I'M</span>
-          <span id="typewriter">ASWIN KRISHNAN</span><span class="caret">_</span>
-        </div>
-
-        <p class="hero-copy reveal">
-          Computer science student, builder and cybersecurity enthusiast.
-          I turn ideas into interfaces, systems and experiments.
-        </p>
-
-        <div class="hero-actions reveal">
-          <a href="#work" class="btn btn-primary magnetic">EXPLORE WORK <i class="fa-solid fa-arrow-down"></i></a>
-          <a href="#contact" class="btn btn-ghost magnetic">CONTACT ME</a>
-        </div>
-      </div>
-
-      <div class="hero-meta reveal">
-        <span>INDIA / KERALA</span>
-        <span>SCROLL TO DISCOVER <i class="fa-solid fa-arrow-down"></i></span>
-      </div>
-    </section>
-
-    <section id="about" class="section about">
-      <div class="section-number">01</div>
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">PROFILE</p>
-          <h2>NOT JUST A<br><span>DEVELOPER.</span></h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-visual reveal tilt">
-            <div class="visual-frame">
-              <img src="assets/about.png" alt="BATRECON artwork">
-              <div class="scanline"></div>
-              <span class="frame-label">IDENTITY // BATRECON</span>
-            </div>
-            <div class="floating-chip chip-one">BUILD / BREAK / REPEAT</div>
-            <div class="floating-chip chip-two">NO FACE. JUST WORK.</div>
-          </div>
-
-          <div class="about-copy">
-            <p class="big-copy reveal">
-              I like the space where <strong>software, cybersecurity, hardware and design</strong>
-              collide.
-            </p>
-            <p class="reveal">
-              My old portfolio was a basic single-page introduction. This version is deliberately
-              more ambitious, it treats the portfolio itself as a product. The goal is simple:
-              make the work feel sharp before the visitor reads a single paragraph.
-            </p>
-
-            <div class="stats reveal">
-              <div><strong>01</strong><span>FINAL YEAR<br>PROJECT</span></div>
-              <div><strong>04+</strong><span>TECH<br>DOMAINS</span></div>
-              <div><strong>∞</strong><span>IDEAS TO<br>BUILD</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="work" class="section work">
-      <div class="section-number">02</div>
-      <div class="container">
-        <div class="section-heading split reveal">
-          <div>
-            <p class="eyebrow">SELECTED WORK</p>
-            <h2>PROJECTS<br><span>IN MOTION.</span></h2>
-          </div>
-          <p class="heading-note">A few builds and experiments that show what I actually like working on.</p>
-        </div>
-
-        <div class="project-list">
-          <article class="project-card reveal tilt" data-project="01">
-            <div class="project-image project-cyan">
-              <div class="project-code">
-                <span>ESP32</span><span>FASTAPI</span><span>FIREBASE</span><span>ML</span>
-              </div>
-              <div class="project-orbit"></div>
-              <i class="fa-solid fa-droplet project-icon"></i>
-            </div>
-            <div class="project-info">
-              <p class="project-index">01 / IOT + ML</p>
-              <h3>SAFEWAVE</h3>
-              <p>
-                Smart environmental monitoring and risk prediction for freshwater.
-                Sensor data, cloud processing and a Random Forest model turn environmental
-                conditions into an interpretable risk signal.
-              </p>
-              <div class="tags"><span>ESP32</span><span>PYTHON</span><span>FASTAPI</span><span>FIREBASE</span></div>
-            </div>
-            <a class="project-arrow" href="#contact" aria-label="Ask about SAFEWAVE"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </article>
-
-          <article class="project-card reveal tilt" data-project="02">
-            <div class="project-image project-red">
-              <div class="terminal">
-                <span>$ whoami</span>
-                <strong>security_learner</strong>
-                <span>$ nmap / burp / wireshark</span>
-                <strong class="blink">_</strong>
-              </div>
-              <i class="fa-solid fa-shield-halved project-icon"></i>
-            </div>
-            <div class="project-info">
-              <p class="project-index">02 / CYBERSECURITY</p>
-              <h3>SECURITY LAB</h3>
-              <p>
-                A growing hands-on lab built around Linux, network reconnaissance,
-                web security testing, packet analysis and CTF-style problem solving.
-              </p>
-              <div class="tags"><span>KALI LINUX</span><span>NMAP</span><span>BURP</span><span>WIRESHARK</span></div>
-            </div>
-            <a class="project-arrow" href="#contact" aria-label="Ask about security lab"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </article>
-
-          <article class="project-card reveal tilt" data-project="03">
-            <div class="project-image project-violet">
-              <div class="csi-wave"><span></span><span></span><span></span><span></span><span></span></div>
-              <i class="fa-solid fa-wifi project-icon"></i>
-            </div>
-            <div class="project-info">
-              <p class="project-index">03 / EMBEDDED</p>
-              <h3>ESP32 CSI LAB</h3>
-              <p>
-                Experiments with Channel State Information on ESP32, turning raw wireless
-                measurements into movement-related signals and visual feedback.
-              </p>
-              <div class="tags"><span>ESP32</span><span>ESP-IDF</span><span>PYTHON</span><span>CSI</span></div>
-            </div>
-            <a class="project-arrow" href="#contact" aria-label="Ask about ESP32 CSI lab"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section skills">
-      <div class="section-number">03</div>
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">TOOLKIT</p>
-          <h2>THE<br><span>STACK.</span></h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-panel reveal">
-            <span class="skill-no">01</span>
-            <i class="fa-solid fa-code"></i>
-            <h3>DEVELOPMENT</h3>
-            <p>Python, HTML, CSS, JavaScript, Kotlin, FastAPI</p>
-          </div>
-          <div class="skill-panel reveal">
-            <span class="skill-no">02</span>
-            <i class="fa-solid fa-microchip"></i>
-            <h3>HARDWARE</h3>
-            <p>ESP32, sensors, ADC modules, IoT data acquisition</p>
-          </div>
-          <div class="skill-panel reveal">
-            <span class="skill-no">03</span>
-            <i class="fa-solid fa-user-secret"></i>
-            <h3>SECURITY</h3>
-            <p>Kali Linux, Nmap, Burp Suite, Wireshark, CTF workflows</p>
-          </div>
-          <div class="skill-panel reveal">
-            <span class="skill-no">04</span>
-            <i class="fa-solid fa-brain"></i>
-            <h3>INTELLIGENCE</h3>
-            <p>Machine learning concepts, Random Forest, data-driven prediction</p>
-          </div>
-        </div>
-
-        <div class="marquee-wrap">
-          <div class="marquee">
-            <span>BUILD</span><b>✦</b><span>SECURE</span><b>✦</b><span>EXPERIMENT</span><b>✦</b>
-            <span>LEARN</span><b>✦</b><span>REPEAT</span><b>✦</b>
-            <span>BUILD</span><b>✦</b><span>SECURE</span><b>✦</b><span>EXPERIMENT</span><b>✦</b>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="statement">
-      <div class="statement-bg parallax" data-speed="0.18"></div>
-      <div class="container reveal">
-        <p class="eyebrow">THE MINDSET</p>
-        <h2>DON'T BUILD<br><span>ORDINARY.</span></h2>
-        <p>Curiosity is cheap. Shipping is the test.</p>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact">
-      <div class="section-number">04</div>
-      <div class="container">
-        <div class="contact-grid">
-          <div class="contact-copy">
-            <p class="eyebrow reveal">GET IN TOUCH</p>
-            <h2 class="reveal">LET'S MAKE<br><span>SOMETHING.</span></h2>
-            <p class="reveal contact-lead">
-              Have a project, collaboration, internship opportunity or just a technically
-              interesting idea? Send it.
-            </p>
-
-            <div class="contact-links reveal">
-              <a href="mailto:gakshaghu@gmail.com" class="contact-line magnetic">
-                <span><i class="fa-solid fa-envelope"></i> EMAIL</span>
-                <strong>gakshaghu@gmail.com</strong>
-              </a>
-              <a href="tel:+918547469184" class="contact-line magnetic">
-                <span><i class="fa-solid fa-phone"></i> PHONE</span>
-                <strong>+91 8547469184</strong>
-              </a>
-              <a href="https://www.instagram.com/solaswin?stkn=MXBhaXdxNG9xOGtnZg==" target="_blank" rel="noopener" class="contact-line magnetic">
-                <span><i class="fa-brands fa-instagram"></i> INSTAGRAM</span>
-                <strong>@solaswin</strong>
-              </a>
-            </div>
-          </div>
-
-          <div class="contact-art reveal tilt">
-            <img src="assets/contact.png" alt="BATRECON contact artwork">
-            <div class="contact-stamp">AVAILABLE<br>FOR<br>OPPORTUNITIES</div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <div>
-        <span class="footer-brand">BAT<span></span>RECON</span>
-        <p>© 2026 ASWIN KRISHNAN. BUILT FROM SCRATCH.</p>
-      </div>
-      <a href="#home" class="back-top magnetic">BACK TO TOP <i class="fa-solid fa-arrow-up"></i></a>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+<section class="contact" id="contact">
+  <div class="section-meta"><span>05 / CONTACT</span><span>OPEN TO OPPORTUNITIES</span></div>
+  <p class="contact-pre">HAVE A CHALLENGE IN MIND?</p><h2>Let's make<br><i>something secure.</i></h2>
+  <div class="contact-bottom"><p>For SOC opportunities, collaborations<br>or a good technical conversation.</p><div class="contact-links"><a href="mailto:aswinkrishnan2114@gmail.com">EMAIL <span>aswinkrishnan2114@gmail.com ↗</span></a><a href="https://www.linkedin.com/in/aswinkrishnan2114/" target="_blank" rel="noopener">LINKEDIN <span>CONNECT WITH ME ↗</span></a><a href="https://www.instagram.com/solaswin" target="_blank" rel="noopener">INSTAGRAM <span>@SOLASWIN ↗</span></a></div></div>
+  <div class="contact-signature">BATRECON<span>®</span><small>NO NOISE. JUST SIGNAL.</small></div>
+</section>
+</main>
+<footer><a href="#top">B/TR.</a><span>© 2026 ASWIN KRISHNAN · BATRECON</span><a href="#top">BACK TO TOP ↑</a></footer>
+<script src="script.js"></script>
+</body></html>
